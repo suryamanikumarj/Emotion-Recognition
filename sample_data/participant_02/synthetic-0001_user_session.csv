@@ -1,0 +1,9 @@
+User ID,Started,Ended,Type,Video Path,Emotion,User Rating
+synthetic-0001,1700003603000,1700003613000,video,videos/excitement_clip.mp4,"""excitement""",5
+synthetic-0001,1700003613000,1700003619000,relax,,,
+synthetic-0001,1700003619000,1700003629000,video,videos/fear_clip.mp4,"""fear""",4
+synthetic-0001,1700003629000,1700003635000,relax,,,
+synthetic-0001,1700003635000,1700003645000,video,videos/happiness_clip.mp4,"""happiness""",3
+synthetic-0001,1700003645000,1700003651000,relax,,,
+synthetic-0001,1700003651000,1700003661000,video,videos/sadness_clip.mp4,"""sadness""",4
+synthetic-0001,1700003661000,1700003667000,relax,,,

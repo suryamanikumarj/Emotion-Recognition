@@ -1,0 +1,4 @@
+# Only needed to record new data with an Emotiv headset (recording/eeg_recorder.py)
+websocket-client
+python-dispatch
+keyboard

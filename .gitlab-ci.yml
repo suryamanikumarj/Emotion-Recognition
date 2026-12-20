@@ -1,0 +1,19 @@
+image: python:3.11-slim
+
+variables:
+  PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
+  TF_CPP_MIN_LOG_LEVEL: "3"
+
+cache:
+  paths:
+    - .cache/pip
+
+tests:
+  stage: test
+  script:
+    - pip install -r requirements.txt
+    - pytest --junitxml=report.xml
+  artifacts:
+    when: always
+    reports:
+      junit: report.xml

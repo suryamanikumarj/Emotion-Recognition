@@ -1,0 +1,38 @@
+# Real recordings must never be committed (participant data)
+data/
+Experiment_Data/
+*.edf
+*.xls
+*.xlsx
+*.npy
+*.mat
+*.csv
+# ...except the synthetic sample data
+!sample_data/**/*.csv
+
+# Pipeline outputs and trained models
+outputs/
+tests/figures/
+models/
+*.keras
+*.h5
+
+# Secrets
+.env
+Ids.txt
+*secret*
+
+# Emotiv library (download from Emotiv's repository)
+cortex.py
+
+# Python / IDE
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.venv/
+venv/
+report.xml
+.cache/
